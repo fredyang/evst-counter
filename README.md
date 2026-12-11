@@ -4,11 +4,13 @@ An Angular workspace containing three implementations of the same counter. The
 applications share a UI and persistence layer, making their state-management
 approaches easy to compare.
 
-| Application | State management | Development URL |
-| --- | --- | --- |
-| `svc-counter` | Angular signals in a service | `http://localhost:4200/` |
-| `ngrx-counter` | NgRx Store and Effects | `http://localhost:4201/` |
-| `evst-ngrx-counter` | EVST with NgRx | `http://localhost:4202/` |
+The live demo can be found https://code.semanticsworks.com/evst-counter/
+
+| Application         | State management             | Development URL          |
+| ------------------- | ---------------------------- | ------------------------ |
+| `svc-counter`       | Angular signals in a service | `http://localhost:4200/` |
+| `ngrx-counter`      | NgRx Store and Effects       | `http://localhost:4201/` |
+| `evst-ngrx-counter` | EVST with NgRx               | `http://localhost:4202/` |
 
 Each application supports incrementing, decrementing, backing up, and restoring
 the counter. The saved value uses browser local storage, and values outside the
